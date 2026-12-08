@@ -48,3 +48,6 @@
 
 ;; ace-window
 (global-set-key (kbd "M-o") 'ace-window)
+
+;; projectile
+(define-key projectile-mode-map (kbd "C-c p") 'projectile-command-map)
