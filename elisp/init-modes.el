@@ -130,9 +130,9 @@
 (setq org-default-notes-file "log.org")
 (setq org-capture-templates
       '(("t" "Todo" entry (file+headline "gtd.org" "Входящие")
-         "* TODO %?\n  CREATED: %U\n  %i")
+         "* TODO %?\nCREATED: %U\n\n\n%i")
         ("l" "Log" entry (file+datetree "log.org")
-         "* %?\n  CREATED: %U\n  %i")))
+         "* %?\nCREATED: %U\n\n\n%i")))
 
 ;; auto-fill for org-mode
 (add-hook 'org-mode-hook 'turn-on-auto-fill)
