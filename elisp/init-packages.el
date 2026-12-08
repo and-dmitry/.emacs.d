@@ -33,6 +33,7 @@
 ;; TODO: switch to use-package?
 (setq my-packages
       '(
+         ace-window
          adoc-mode
          beacon
          dumb-jump
