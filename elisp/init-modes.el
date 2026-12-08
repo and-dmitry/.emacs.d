@@ -87,7 +87,7 @@
 (smex-initialize)
 
 ;; projectile
-(projectile-global-mode)
+(projectile-mode +1)
 
 ;; which-key
 (which-key-mode)
